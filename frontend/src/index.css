@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Print Styles */
+@media print {
+  /* সাইডবার এবং হেডার লুকাও */
+  nav, header, .no-print {
+    display: none !important;
+  }
+  
+  /* মেইন কন্টেন্ট ফুল পেজ হবে */
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  
+  /* প্রিন্ট হেডার দেখাও */
+  .print-header {
+    display: block !important;
+  }
+
+  body {
+    background: white;
+  }
+}
